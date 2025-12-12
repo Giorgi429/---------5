@@ -16,7 +16,7 @@ The project demonstrates the use of semantic HTML tags and CSS for layout and st
 * `css/`
     * `style.css` - Main stylesheet for the project.
     * `reset.css` - CSS reset file.
-* `images/` - Contains all assets (logos, book covers, icons).
+* `images/` - Contains all assets (logos, picture, icons).
 
 ## 🚀 How to Run
 1.  Clone this repository to your local machine:
